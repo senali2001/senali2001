@@ -6,7 +6,7 @@
 - 💻 Currently learning NextJs, Java SpringBoot, Dart, Node.Js
 - 🌱 Open Source Enthusiast
 - 📫 Reach me: navodhyasenali@gmail.com
-- Portfolio link - wwww.senali.me
+- Portfolio link - www.senali.me
 
   
 ## Connect with Me
